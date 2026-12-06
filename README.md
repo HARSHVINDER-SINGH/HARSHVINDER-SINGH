@@ -152,28 +152,23 @@ Explores intelligent resource-control approaches for future wireless systems.
 
 **Additional research interests:** embodied intelligence · cognitive architectures · world models · neurosymbolic reasoning · GAIA-Q · autonomous decision-making.
 
-## 📈 GitHub activity
+## 🎧 Currently Vibing To
 
-<div align="center">
+<p align="center">
+  <a href="https://youtu.be/bclQyDG-JNA" target="_blank">
+    <img src="https://img.youtube.com/vi/bclQyDG-JNA/hqdefault.jpg"
+         alt="Listen to my favourite song on YouTube"
+         width="400">
+  </a>
+</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HARSHVINDER-SINGH&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHVINDER-SINGH&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<p align="center">
+  🎵 <b>My Favourite Track</b><br>
+  <a href="https://youtu.be/bclQyDG-JNA">▶ Listen on YouTube</a>
+</p>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=HARSHVINDER-SINGH&theme=tokyo-night&hide_border=true" alt="Contribution activity graph"/>
 
-</div>
-
-### 🐍 Contribution snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake.svg"/>
-  </picture>
-</div>
 
 ## 🧭 Current learning & build queue
 
