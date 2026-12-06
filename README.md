@@ -18,17 +18,17 @@ SETUP:
 
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=750&color=00D9FF&center=true&vCenter=true&width=850&lines=Turning+Data+into+Decisions;Engineering+Practical+AI+Systems;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Researching+Intelligent+Architectures;Build.+Measure.+Learn.+Iterate." alt="Animated introduction"/>
 
-<a href="https://www.linkedin.com/in/harshvindersingh15122000/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/in/harshvindersingh15/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:singh.harshvinder2000@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://github.com/YOUR_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-181717?style=for-the-badge&logo=github" alt="Projects"/></a>
+<a href="https://github.com/HARSHVINDER-SINGH?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-181717?style=for-the-badge&logo=github" alt="Projects"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=HARSHVINDER-SINGH&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" alt="Profile views"/>
 
 </div>
 
 ---
 
-## `whoami` — About me
+## `who am i` — About me
 
 I work across the data and AI lifecycle: understanding a problem, preparing and analysing data, developing models and applications, and translating technical work into useful outcomes.
 
@@ -154,12 +154,12 @@ Explores intelligent resource-control approaches for future wireless systems.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=HARSHVINDER-SINGH&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HARSHVINDER-SINGH&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
 
 <img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" alt="Contribution activity graph"/>
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=HARSHVINDER-SINGH&theme=tokyo-night&hide_border=true" alt="Contribution activity graph"/>
 
 </div>
 
@@ -167,9 +167,9 @@ Explores intelligent resource-control approaches for future wireless systems.
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
-    <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake.svg"/>
+    <img alt="Animated contribution graph snake" src="https://raw.githubusercontent.com/HARSHVINDER-SINGH/HARSHVINDER-SINGH/output/github-contribution-grid-snake.svg"/>
   </picture>
 </div>
 
@@ -189,7 +189,7 @@ Explores intelligent resource-control approaches for future wireless systems.
 I'm open to thoughtful collaboration in data, AI, applied research and software engineering.
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/harshvindersingh15122000/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
+  <a href="https://www.linkedin.com/in/harshvindersingh15/"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin"/></a>
   <a href="mailto:singh.harshvinder2000@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail"/></a>
   <br/><br/>
   **Build · Research · Deploy · Improve**
