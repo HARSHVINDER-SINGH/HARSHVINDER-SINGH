@@ -19,7 +19,9 @@ SETUP:
 <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=750&color=00D9FF&center=true&vCenter=true&width=850&lines=Turning+Data+into+Decisions;Engineering+Practical+AI+Systems;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Researching+Intelligent+Architectures;Build.+Measure.+Learn.+Iterate." alt="Animated introduction"/>
 
 <a href="https://www.linkedin.com/in/harshvindersingh15/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:singh.harshvinder2000@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:singh.harshvinder2000@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 <a href="https://github.com/HARSHVINDER-SINGH?tab=repositories"><img src="https://img.shields.io/badge/Explore-Projects-181717?style=for-the-badge&logo=github" alt="Projects"/></a>
 
 <img src="https://komarev.com/ghpvc/?username=HARSHVINDER-SINGH&label=PROFILE%20VIEWS&color=00D9FF&style=flat-square" alt="Profile views"/>
