@@ -117,8 +117,6 @@ I work across the data and AI lifecycle: understanding a problem, preparing and 
 
 ## 🏗️ Selected projects
 
-> Replace each `REPO_LINK` placeholder with the actual repository URL. Keep only projects with a working README, source code and reproducible instructions.
-
 | Project | Domain | Stack / focus | Repository |
 |---|---|---|---|
 | Embodied AGI Architecture | AI research | World models, memory, reasoning, RL | [Add link](REPO_LINK) |
